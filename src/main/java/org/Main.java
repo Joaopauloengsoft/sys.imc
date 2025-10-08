@@ -14,7 +14,7 @@ public class Main extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader();
-        Parent root = fxmlLoader.load(new FileInputStream(PathFXML.pathFXML() + "\\MainView.fxml"));
+        Parent root = FXMLLoader.load(getClass().getResource("/MainView.fxml"));
         Scene scene = new Scene(root, 900, 600);
         stage.setTitle("Hello!");
         stage.setScene(scene);
